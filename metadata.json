@@ -1,0 +1,5 @@
+{
+  "name": "AquaDrop - AI Water Delivery",
+  "description": "An AI-powered system for a 'Swiggy for Water Cans' platform. It aggregates multiple water brands, offers real-time availability, subscriptions, bulk orders, and features an AI assistant for a seamless user experience.",
+  "requestFramePermissions": []
+}
